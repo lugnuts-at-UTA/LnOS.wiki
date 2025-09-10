@@ -1,1 +1,1 @@
-Welcome to the lnos wiki!
+Welcome to the LnOS wiki!
