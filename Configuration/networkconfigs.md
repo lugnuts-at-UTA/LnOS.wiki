@@ -21,7 +21,8 @@ sudo ip link set enp3s0 up
 sudo dhclient enp3s0   # or: sudo dhcpcd enp3s0
 ```
 
-For wireless:
+For wireless:  
+This guide assumes the example device of wlp2s0. Use the device that shows as a result in `ip link`.
 ```bash
 sudo ip link set wlp2s0 up
 ```
