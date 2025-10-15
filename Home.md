@@ -31,6 +31,6 @@ git branch <branch-name-here>
 ```bash 
 # assuming you're on your own branch
 git fetch origin master 
-git rebase master
-git merge master
+git switch master
+git merge <your-branch-name>
 ```
