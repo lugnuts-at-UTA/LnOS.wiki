@@ -13,3 +13,24 @@ Refer to the [Network Configuration](Configuration/networkconfigs). -->
 
 ### What desktop do I use?
 Refer to the [FAQ](FAQ)
+
+### How do i edit the wiki ?
+* clone it locally
+```bash
+git clone https://github.com/lugnuts-at-UTA/LnOS.wiki.git
+
+```
+
+* make a branch 
+```bash
+git branch <branch-name-here>
+```
+
+* make changes locally 
+* after changes, merge with master
+```bash 
+# assuming you're on your own branch
+git fetch origin master 
+git rebase master
+git merge master
+```
