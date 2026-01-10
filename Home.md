@@ -1,4 +1,4 @@
-# LnOS Wiki
+# LnOS Arch Edition Wiki
 
 <p align="center">
   <img src="https://github.com/uta-lug-nuts/LnOS/blob/main/docs/images/Tux_with_toolbox.png?raw=true" width="50%" alt="tux with toolbox">
@@ -6,11 +6,11 @@
 
 ## Frequently Asked Questions
 
-### How do I install LnOS?
+### How do I install LnOS Arch Edition?
 Refer to the [Installation Guide](installation).
 
 ### How do I connect to the internet?
-Refer to the [Network Configuration](Network Configuration). If that fails, consult the [Arch Wiki](https://wiki.archlinux.org/title/Network_configuration).
+Refer to the [Network-Configuration](Network Configuration). If that fails, consult the [Arch Wiki](https://wiki.archlinux.org/title/Network_configuration).
 
 <!-- ### How do I use Bluetooth?
 Refer to the [Network Configuration](Configuration/networkconfigs). -->
