@@ -10,7 +10,7 @@ At the time of this writing, we sought to build an operating system for the club
 
 It still very much has a lot of room for improvement, and Mavericks are welcome to build on this operating system. We welcome collaboration 👍
 
-There is a LnOS Debian Edition we have been discussing, but so far nothing too ambitious in 2026.
+There is an LnOS Debian Edition we have been discussing, but so far nothing too ambitious in 2026.
 
 Robert
 
