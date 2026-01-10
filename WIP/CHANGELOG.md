@@ -2,6 +2,18 @@
 
 * note this will be probably automated in the future
 
+# LnOS Arch Edition Version 1.0.0
+
+LnOS Arch Edition version 1.0.0 was shipped 9/25/2025. We collectively view the Arch Linux edition to be about completed though it is far from polished as many in the Linux are accustomed to for robust computing in Linux.
+
+At the time of this writing, we sought to build an operating system for the club that works for us on campus.
+
+It still very much has a lot of room for improvement, and Mavericks are welcome to build on this operating system. We welcome collaboration 👍
+
+There is a LnOS Debian Edition we have been discussing, but so far nothing too ambitious in 2026.
+
+- Robert
+
 # LnOS Autostart Fixes - Final Changes
 
 ## Overview
