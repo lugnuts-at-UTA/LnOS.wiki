@@ -3,7 +3,7 @@
 * [Installation](Installation)
 * [Tiling Window Managers](Tiling-Window-Managers)
 * [Developer Guide](Developer-Guide)
-* [Network Configuration](networkconfigs)
+* [Network Configuration](Network-Configuration)
 * [Contributing](Contributing)
 * [Testing](Testing)
 * [ISO Build](iso-build-readme)
