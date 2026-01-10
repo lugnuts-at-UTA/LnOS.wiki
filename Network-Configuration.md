@@ -5,7 +5,7 @@ It covers both wired (Ethernet) and wireless (Wi-Fi) setups.
 
 ---
 
-## 1. Activate a Wi-Fi Connection with Network Manager Text User Interface
+## 1. Activate a Wi-Fi Connection with NetworkManager
 
 Run:
 
