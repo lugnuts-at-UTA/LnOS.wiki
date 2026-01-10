@@ -1,4 +1,4 @@
-# LnOS Wiki
+# LnOS Arch Edition Wiki
 
 <p align="center">
   <img src="https://github.com/uta-lug-nuts/LnOS/blob/main/docs/images/Tux_with_toolbox.png?raw=true" width="50%" alt="tux with toolbox">
