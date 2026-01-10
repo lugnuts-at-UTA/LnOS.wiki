@@ -4,7 +4,7 @@
 
 # LnOS Arch Edition Version 1.0.0
 
-LnOS Arch Edition version 1.0.0 was shipped 9/25/2025. We collectively view the Arch Linux edition to be about completed though it is far from polished as many in the Linux are accustomed to for robust computing in Linux.
+LnOS Arch Edition version 1.0.0 was shipped 9/25/2025. We collectively view the Arch Linux edition to be about completed though it is far from polished as many in the Linux community are accustomed to for robust computing in Linux.
 
 At the time of this writing, we sought to build an operating system for the club that works for us on campus.
 
