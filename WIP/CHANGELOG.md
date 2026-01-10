@@ -12,7 +12,7 @@ It still very much has a lot of room for improvement, and Mavericks are welcome 
 
 There is a LnOS Debian Edition we have been discussing, but so far nothing too ambitious in 2026.
 
-- Robert
+Robert
 
 # LnOS Autostart Fixes - Final Changes
 
