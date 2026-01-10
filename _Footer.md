@@ -7,7 +7,7 @@
 * [Contributing](Contributing)
 * [Testing](Testing)
 * [ISO Build](ISO-Images)
-* [GPG Setup](GPG-Setup)
+* [GPG Setup](GPG)
 * [Arm Image Expansion](Installation/arm-image-expansion)
 * [CHANGELOG](CHANGELOG)
 * [To Do List](TODO)
