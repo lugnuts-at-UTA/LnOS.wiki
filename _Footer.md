@@ -8,7 +8,7 @@
 * [Testing](Testing)
 * [ISO Build](ISO-Images)
 * [GPG Setup](GPG)
-* [Arm Image Expansion](Installation/arm-image-expansion)
+* [Arm Image Expansion](ARM)
 * [CHANGELOG](CHANGELOG)
 * [To Do List](TODO)
 * [Frequently Asked Questions](FAQ)
