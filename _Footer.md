@@ -6,7 +6,7 @@
 * [Network Configuration](Network-Configuration)
 * [Contributing](Contributing)
 * [Testing](Testing)
-* [ISO Build](iso-build-readme)
+* [ISO Build](ISO-Build)
 * [GPG Setup](GPG-Setup)
 * [Arm Image Expansion](Installation/arm-image-expansion)
 * [CHANGELOG](CHANGELOG)
