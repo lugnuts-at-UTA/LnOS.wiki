@@ -6,7 +6,7 @@
 
 ## Frequently Asked Questions
 
-### How do I install LnOS Arch Edition?
+### How do I install LnOS?
 Refer to the [Installation Guide](installation).
 
 ### How do I connect to the internet?
