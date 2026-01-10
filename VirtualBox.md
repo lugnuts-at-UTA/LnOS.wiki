@@ -1,4 +1,4 @@
-# Virtual Box Setup
+# VirtualBox Setup
 
 This is a guide for LnOS's to install Virtualbox.
 Because LnOS uses a custom Linux kernel (linux-hardened) it adds security features.
