@@ -13,6 +13,7 @@ This guide explains how to build and use the custom LnOS Arch Linux ISO.
 ### For GitHub Actions
 - Repository with GitHub Actions enabled
 - Workflows will automatically build on push to main or manual trigger
+- Releases are tagged. See [Releases](https://github.com/lugnuts-at-UTA/LnOS/releases) page.
 
 ## Build Instructions
 
