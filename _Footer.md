@@ -9,7 +9,7 @@
 * [ISO Build](ISO-Images)
 * [GPG Setup](GPG)
 * [Arm Image Expansion](ARM)
-* [CHANGELOG](CHANGELOG)
+* [Changelog](Changelog)
 * [To Do List](TODO)
 * [Frequently Asked Questions](FAQ)
 <!-- * [User Guide](User-Guide) -->
