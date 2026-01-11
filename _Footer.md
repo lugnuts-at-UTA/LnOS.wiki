@@ -2,7 +2,7 @@
 * [Issues and Requests](Issues)
 * [Installation](Installation)
 * [Tiling Window Managers](Tiling-Window-Managers)
-* [Developer Guide](Developer-Guide)
+* [Developers Guide](Developers-Guide)
 * [Network Configuration](Network-Configuration)
 * [Contributing](Contributing)
 * [Testing](Testing)
