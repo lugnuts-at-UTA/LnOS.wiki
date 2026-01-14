@@ -80,8 +80,12 @@ Recommendation:
 
 - If no device appears, install or enable the appropriate driver and confirm `linux-firmware` is available.
 
+- Manually adding WiFi connection (advanced).
+
 ## 7. LnOS @ UTA
 
-If all else fails for UTA students we recommend contacting the club or checking UTA OIT WiFi wireless network page to connect to WiFi internet: https://oit.uta.edu/services/wireless-network/
+If all else fails for UTA students we recommend contacting the club or checking UTA OIT to connect to WiFi internet: https://oit.uta.edu/services/wireless-network/
+
+Secure programming is important.
 
 ---
