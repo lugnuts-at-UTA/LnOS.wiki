@@ -83,11 +83,11 @@ Recommendations:
 
 - If no device appears, install or enable the appropriate driver and confirm `linux-firmware` is available.
 
-- NetworkManager Text User Interface with `nmtui`. This is the most straightforward method for wireless WiFi internet.
+- NetworkManager Text User Interface with `nmtui`.
 
 - Manually adding WiFi connection (advanced).
 
-- Depending on the desktop environment you install they should have the network configuration settings at desktop runtime.
+- Depending on the desktop environment you install they should have the network configuration settings at installation time.
 
 ## LnOS @ UTA
 
