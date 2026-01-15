@@ -1,41 +1,44 @@
 # Network Configuration
 
 This is a guide for connecting to the internet on LnOS Arch Edition.  
-It covers both wired (Ethernet) and wireless (Wi-Fi) setups.
 
 ---
 
-## 1. Activate a Wi-Fi Connection with NetworkManager
+## NetworkManager command-line interface
 
-Run:
+```bash
+nmcli connection add type wifi connection.id 'UTA WiFi' wifi.ssid 'UTA WiFi' \ 
+wifi.mode infrastructure wifi-sec.key-mgmt wpa-eap 802-1x.eap peap 802-1x.identity "<your UTA username here>" \ 
+802-1x.phase2-auth mschapv2 802-1x.password "<your UTA password here>"
+```
+
+## Activate a Wi-Fi Connection with NetworkManager
 
 ```bash
 nmtui
 ```
 
-## 2. Manual Method: Check Network Devices 
-
-Run:
+## Check Network Devices 
 
 ```bash
 ip link
 ```
 
-## 3. Enable Network Interface with DHCP
+## Enable Network Interface with DHCP
+These are example network devices. Here `wlp2s0` and `enp3s0` would be the example network device interfaces from running the `ip link` command.
 
 For wired:
 ```bash
 sudo ip link set enp3s0 up
-sudo dhclient enp3s0   # or: sudo dhcpcd enp3s0
+sudo dhclient enp3s0   # or sudo dhcpcd enp3s0
 ```
 
 For wireless:  
-This guide assumes the example device of wlp2s0. Use the device that shows as a result in `ip link`.
 ```bash
 sudo ip link set wlp2s0 up
 ```
 
-## 4. Wi-Fi Login Settings/Configurations
+## Wi-Fi Login Settings/Configurations
 
 Check available networks:
 ```bash
@@ -57,13 +60,13 @@ nmcli device wifi connect "eduroam" \
     --ask
 ```
 
-## 5. Check Internet Connection
+## Check Internet Connection
 
 ```bash
 ping -c 3 ping.archlinux.org
 ```
 
-## 6. Network Card and Recommendations
+## Network Card and Recommendations
 
 If your system does not detect a network card (NIC), the most common reasons are:
 
@@ -80,9 +83,11 @@ Recommendation:
 
 - If no device appears, install or enable the appropriate driver and confirm `linux-firmware` is available.
 
+- NetworkManager Text User Interface with `nmtui`. This is the most straightforward method for wireless WiFi internet.
+
 - Manually adding WiFi connection (advanced).
 
-## 7. LnOS @ UTA
+## LnOS @ UTA
 
 If all else fails for UTA students we recommend contacting the club or contacting UTA OIT to connect to WiFi internet: https://oit.uta.edu/services/wireless-network/
 
