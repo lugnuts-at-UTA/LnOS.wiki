@@ -77,7 +77,7 @@ If your system does not detect a network card (NIC), the most common reasons are
   - For custom builds, ensure `linux-firmware` is listed under `packages.x86_64` or `packages.aarch64`.
 
 
-Recommendation:
+Recommendations:
 
 - Verify that your NIC is listed with `ip link`.
 
