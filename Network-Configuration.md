@@ -87,6 +87,8 @@ Recommendations:
 
 - Manually adding WiFi connection (advanced).
 
+- Depending on the desktop environment you install they should have the network configuration settings at desktop runtime.
+
 ## LnOS @ UTA
 
 If all else fails for UTA students we recommend contacting the club or contacting UTA OIT to connect to WiFi internet: https://oit.uta.edu/services/wireless-network/
